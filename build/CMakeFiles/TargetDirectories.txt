@@ -1,0 +1,3 @@
+C:/Users/eliah/coding/repos/random/cpp/minecrat-pc-v1/build/CMakeFiles/McPc.dir
+C:/Users/eliah/coding/repos/random/cpp/minecrat-pc-v1/build/CMakeFiles/edit_cache.dir
+C:/Users/eliah/coding/repos/random/cpp/minecrat-pc-v1/build/CMakeFiles/rebuild_cache.dir
